@@ -8,7 +8,7 @@
 ## Project Description
 This webpage checks a sample password using JavaScript DOM manipulation.
 
-## How It Works
+## How to Run
 1. Enter the student's name and a sample password.
 2. Click the **Check Strength** button.
 3. If either field is empty, a red warning is displayed.
